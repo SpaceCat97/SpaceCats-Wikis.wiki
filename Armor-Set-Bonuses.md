@@ -134,4 +134,6 @@ Armor Set Bonuses
 
 ***
 
+<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Dot-Coin-Mod"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/DCM-logo.png" width="200"></a>
+
 <a href="">(https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/back.png)</a>
