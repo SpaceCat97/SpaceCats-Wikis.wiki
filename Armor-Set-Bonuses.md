@@ -24,11 +24,4 @@ Armor Set Bonuses
         <td>If true, set only applies to players</td>
         <td>true</td>
     </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
 </table>
