@@ -15,7 +15,7 @@ Armor Set Bonuses
         <td>String</td>
         <td>Yes</td>
         <td>The display name</td>
-        <td><td>
+        <td>-<td>
     </tr>
     <tr>
     	<td>performanceMode</td>
