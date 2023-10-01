@@ -27,9 +27,51 @@ Armor Set Bonuses
     <tr>
     	<td>head</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the head armor slot</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>body</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the body armor slot</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>legs</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the legs armor slot</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>boots</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the boots armor slot</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>mainHand</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the main hand slot (the currently held item)</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>offHand</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for the off hand slot</td>
+        <td>-</td>
+    </tr>
+    <tr>
+    	<td>additionalSetPieces</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/AdditionalSetPieces-Object">AdditionalSetPieces Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Data for Curios (forge) or Trinkets (fabric) slots</td>
+        <td>-</td>
     </tr>
     <tr>
     	<td></td>
