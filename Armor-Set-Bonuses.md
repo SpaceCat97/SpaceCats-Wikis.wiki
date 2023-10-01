@@ -15,7 +15,7 @@ Armor Set Bonuses
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
         <td>The display name</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>performanceMode</td>
@@ -29,146 +29,83 @@ Armor Set Bonuses
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the head armor slot</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>body</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the body armor slot</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>legs</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the legs armor slot</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>boots</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the boots armor slot</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>mainHand</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the main hand slot (the currently held item)</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>offHand</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for the off hand slot</td>
-        <td>-</td>
+        <td></td>
     </tr>
     <tr>
     	<td>additionalSetPieces</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/AdditionalSetPieces-Object">AdditionalSetPieces Object</a></td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/AdditionalSetPieces-Object">AdditionalSetPieces Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Data for Curios (forge) or Trinkets (fabric) slots</td>
-        <td>-</td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+    	<td>partialBonusRequiredAmount</td>
+        <td>Integer</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
+        <td>How many pieces of a set need to be required to trigger the partial bonuses? Must be less than the amount of pieces the set has. Condition: is "partialSetBonuses" defined?</td>
         <td></td>
     </tr>
     <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+    	<td>partialSetBonuses</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Bonus-Object">Bonus Object Array</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Bonuses to apply when the partial set conditions are met</td>
         <td></td>
     </tr>
     <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+    	<td>fullSetBonuses</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Bonus-Object">Bonus Object Array</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
+        <td>Bonuses to apply when the set is fully equipped</td>
         <td></td>
     </tr>
     <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+    	<td>hideGeneratedTooltip</td>
+        <td>Boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Hides the mod-generated tooltop that appears on set items</td>
+        <td>false</td>
     </tr>
     <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+    	<td>customTooltips</td>
+        <td>String Array</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Adds custom lines to the tooltips of items that are a part of this set (normally used alongside "hideGeneratedTooltip")</td>
         <td></td>
     </tr>
 </table>
