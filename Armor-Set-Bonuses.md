@@ -6,21 +6,21 @@ Armor Set Bonuses
 	<tr>
     	<th>Field Name</th>
         <th>Data Type</th>
-        <th>Required?</th>
+        <th>Required</th>
         <th>Description</th>
         <th>Default Value</th>
     </tr>
     <tr>
     	<td>armorSetName</td>
         <td>String</td>
-        <td>Yes</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="100"></td>
         <td>The display name</td>
         <td>-</td>
     </tr>
     <tr>
     	<td>performanceMode</td>
         <td>Boolean</td>
-        <td>No</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="100"></td>
         <td>If true, set only applies to players (faster processing)</td>
         <td>true</td>
     </tr>
@@ -134,4 +134,4 @@ Armor Set Bonuses
 
 ***
 
-<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/back.png" width="200"></a>
+<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
