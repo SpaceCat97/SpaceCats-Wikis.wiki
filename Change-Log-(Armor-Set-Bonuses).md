@@ -79,10 +79,10 @@
 >
 > Added conditions - bonuses will activate based on specified conditions. They will also display in the tooltip. Please see wiki for more info.
 
-### 1.16 V7, 1.18 V7, 1.19 V7 <sub>(1.16.5, 1.18.2, 1.19.2)</sub>
+### V7 <sub>(1.16.5, 1.18.2, 1.19.2)</sub>
 > Reworked armor set netcode to reduce how much is sent in one packet.
 
-### 1.16 V6, 1.18 V6 <sub>(1.16.5, 1.18.2)</sub>
+### V6 <sub>(1.16.5, 1.18.2)</sub>
 > Added curios support due to popular demand.
 > - To use, add a new field named "curios". This should be an array of objects.
 > - Each entry in the array is the same as the setpiece, it also has mixAndMatch support, just like the other setpieces
@@ -96,7 +96,7 @@
 > Improved tooltip descriptions slightly.<br>
 > Changed default armor generator to do attribute for health boost on diamond set (instead of effect).
 
-### 1.16 V5, 1.18 V5 <sub>(1.16.5, 1.18.2)</sub>
+### V5 <sub>(1.16.5, 1.18.2)</sub>
 > 1.16 - Fixed duplicate effects not applying - this was acheived by changing how effects are removed (they will now remove after their time has expired).<br>
 >
 > Both:<br>
