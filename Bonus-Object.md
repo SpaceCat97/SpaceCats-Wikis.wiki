@@ -26,7 +26,6 @@ Bonus Object
         <td>The key of the effect/value. See this list</td>
         <td></td>
     </tr>
-
     <tr>
     	<td>mixAndMatch</td>
         <td>String Array</td>
