@@ -1,7 +1,3 @@
-Bonus Object
-
-***
-
 # JSON Specification
 
 <table>
