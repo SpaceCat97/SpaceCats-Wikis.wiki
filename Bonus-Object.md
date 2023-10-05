@@ -30,7 +30,7 @@ Bonus Object
     	<td>value</td>
         <td>Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Effect: the level of the effect, Attribute: the amount to add. If an attribute, this can be negative</td>
+        <td><b>Effect</b>: the level of the effect<br><b>Attribute</b>: the amount to add. If an attribute, this can be negative</td>
         <td></td>
     </tr>
     <tr>
