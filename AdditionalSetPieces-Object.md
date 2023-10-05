@@ -1,5 +1,3 @@
-AdditionalSetPieces Object
-
 With this field, there is no need to specify what slot the item should be in, the mod will search all available curios/trinket slots.
 
 ***
