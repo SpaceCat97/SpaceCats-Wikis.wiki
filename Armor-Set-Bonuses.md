@@ -1,6 +1,8 @@
-Armor Set Bonuses
+Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
 
 ***
+
+# JSON Specification
 
 <table>
 	<tr>
