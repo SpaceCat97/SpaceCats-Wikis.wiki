@@ -1,7 +1,3 @@
-SetPiece Object
-
-***
-
 # JSON Specification
 
 <table>
