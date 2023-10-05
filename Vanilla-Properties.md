@@ -1,7 +1,3 @@
-# Vanilla Properties List
-
-***
-
 # Vanilla Effects
 > minecraft:speed<br>
 > minecraft:slowness<br>
