@@ -18,11 +18,11 @@
 
 ***
 
-### 10.1 (1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.20.2) - HOTFIX
+### 10.1 - HOTFIX <sub>(1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.20.2)</sub>
 > Fixed mainHand validation logic.
 > Added another message to log detailing number of armor sets loaded and how many failed.
 
-### 10.0 (1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.20.2)
+### 10.0 <sub>(1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.20.2)</sub>
 > Added "performanceMode" boolean option to ArmorSet config (default = true). Set to true to make the set only apply to players (and therefore reduce entity processing).<br>
 > Added a limiter for amount of entity updates, armor sets will no longer apply every tick, instead they will apply every 10 ticks (twice per second).<br>
 > Stopped ASB processing Animals, because that is a huge waste of time.<br>
@@ -33,7 +33,7 @@
 > Backported to 1.16.5
 > Updated to 1.20.1 and 1.20.2.
 
-### 9.0 (1.18.2, 1.19.2)
+### 9.0 <sub>(1.18.2, 1.19.2)</sub>
 > Reworked events so that immunities are blocked before being applied to the character.
 >
 > Added "onlyImmuneToNewEffects" to the bonus object. This is used for immunities. If set to true, the armor will only stop new effects applying to the character (meaning you can't remove effects by swapping armor). This is done on a per-bonus basis.<br>
@@ -50,24 +50,24 @@
 >
 > Backported to 1.18.2
 
-### 19.8.4
+### 19.8.4 <sub>(1.19.2)</sub>
 > Added new validation check: If partialBonusRequiredAmount is greater than 0 and no partial bonuses are set, it will throw an error.<br>
 > Second attempt to fix concurrentmodification issue with immunities.
 
-### 19.8.3 - HOTFIX
+### 19.8.3 - HOTFIX <sub>(1.19.2)</sub>
 > Fixed attribute crash and null pointers.<br>
 > Fixed mainhand, offhand, and additional slot sets not working properly.<br>
 > Fixed immunities crash.<br>
 > Improved attack and interaction.<br>
 > Cleanup + typo fixes.<br>
 
-### 19.8.2 - HOTFIX
+### 19.8.2 - HOTFIX <sub>(1.19.2)</sub>
 > Sorted a few null pointers and crashes
 
-### 19.8.1 - HOTFIX
+### 19.8.1 - HOTFIX <sub>(1.19.2)</sub>
 > Fixed item detection for modded items
 
-### 19.8.0
+### 19.8.0 <sub>(1.19.2)</sub>
 > Changed logging slightly to log more than one issue when it comes to bonuses.<br>
 > Changed how tooltips work to accomodate more complex bonuses (you must now use shift+control).
 >
@@ -79,10 +79,10 @@
 >
 > Added conditions - bonuses will activate based on specified conditions. They will also display in the tooltip. Please see wiki for more info.
 
-### 1.16 V7, 1.18 V7, 1.19 V7
+### 1.16 V7, 1.18 V7, 1.19 V7 <sub>(1.16.5, 1.18.2, 1.19.2)</sub>
 > Reworked armor set netcode to reduce how much is sent in one packet.
 
-### 1.16 V6, 1.18 V6
+### 1.16 V6, 1.18 V6 <sub>(1.16.5, 1.18.2)</sub>
 > Added curios support due to popular demand.
 > - To use, add a new field named "curios". This should be an array of objects.
 > - Each entry in the array is the same as the setpiece, it also has mixAndMatch support, just like the other setpieces
@@ -96,7 +96,7 @@
 > Improved tooltip descriptions slightly.<br>
 > Changed default armor generator to do attribute for health boost on diamond set (instead of effect).
 
-### 1.16 V5, 1.18 V5
+### 1.16 V5, 1.18 V5 <sub>(1.16.5, 1.18.2)</sub>
 > 1.16 - Fixed duplicate effects not applying - this was acheived by changing how effects are removed (they will now remove after their time has expired).<br>
 >
 > Both:<br>
