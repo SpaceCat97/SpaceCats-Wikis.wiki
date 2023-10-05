@@ -34,6 +34,13 @@ Bonus Object
         <td></td>
     </tr>
     <tr>
+    	<td>modifierUUID</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
+        <td>MUST be defined if "type"="attribute". This must be unique.</td>
+        <td></td>
+    </tr>
+    <tr>
     	<td>mixAndMatch</td>
         <td>String Array</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
