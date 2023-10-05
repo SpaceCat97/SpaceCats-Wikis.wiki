@@ -27,6 +27,13 @@ Bonus Object
         <td></td>
     </tr>
     <tr>
+    	<td>value</td>
+        <td>Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
+        <td>Effect: the level of the effect, Attribute: the amount to add. If an attribute, this can be negative</td>
+        <td></td>
+    </tr>
+    <tr>
     	<td>mixAndMatch</td>
         <td>String Array</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
