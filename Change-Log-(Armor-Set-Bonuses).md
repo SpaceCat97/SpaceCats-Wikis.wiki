@@ -158,3 +158,7 @@
 
 ### 1.16 V1, 1.17 V1
 > First release!
+
+***
+
+<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Armor-Set-Bonuses"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
