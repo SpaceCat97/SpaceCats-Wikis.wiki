@@ -5,7 +5,7 @@ Bonus Object
 # JSON Specification
 
 <table>
-	<tr>
+    <tr>
     	<th>Field Name</th>
         <th>Data Type</th>
         <th>Required</th>
