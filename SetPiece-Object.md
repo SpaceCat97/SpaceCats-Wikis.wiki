@@ -13,18 +13,25 @@ SetPiece Object
         <th>Default Value</th>
     </tr>
     <tr>
-    	<td>armorSetName</td>
+    	<td>itemKey</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>The display name</td>
+        <td>The item to use: modId and itemId - Eg. "minecraft:dirt"</td>
         <td></td>
     </tr>
     <tr>
-    	<td>performanceMode</td>
+    	<td>mixAndMatch</td>
+        <td>String Array</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Allows for several items in this slot. The string should be an itemKey</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>mustBeEmpty</td>
         <td>Boolean</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>If true, set only applies to players (faster processing)</td>
-        <td>true</td>
+        <td>If true, this slot must be empty to apply the bonus</td>
+        <td>false</td>
     </tr>
 </table>
 
