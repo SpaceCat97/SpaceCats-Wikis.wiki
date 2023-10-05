@@ -104,14 +104,14 @@
 > Added a check to make sure that the 'partialBonusRequiredAmount' must be less than the total armor pieces (basically another error message to help you work out what's gone wrong).<br>
 > Fixed tooltips so they now synchronise per-level (client-server communication).
 
-### 1.16 V4, 1.18 V4
+### V4 <sub>(1.16.5, 1.18.2)</sub>
 > 1.18 - Fixed main and offhand not detecting.<br>
 >
 > Both:<br>
 > Added 'interactionType' field - you can now decide how a bonus is applied to the player/another entity. See the wiki for more info (default = "self").<br>
 > Added 'interactionDuration' field. This is intended to be used for potion effects applied to other entities.
 
-### 1.16 V3, 1.18 V3
+### V3 <sub>(1.16.5, 1.18.2)</sub>
 > Added detection for different attribute modification types.
 > - To use this add "attributeOperation" field to the Bonus object.
 > - Possible values:
@@ -127,19 +127,10 @@
 > Fixed potion effects applying weirdly causing erratic behaviour. <br>
 > Fixed serverside crashes
 
-### 1.16 V2, 1.17 V2, 1.18 V2
-> Fixed issue with partial armor sets.<br>
-> Fixed full armor sets with less than 4 pieces not working.<br>
-> Fixed attributes not getting checked.<br>
-> Reworked a load of verification logic so it is less restrictive.<br>
-> <br>
-> Added support for mainHand and offHand SetPieces. These are added the same way as the rest.<br>
-> Added line break after set descriptions.<br>
-
-### 1.16 V2, 1.17 V2, 1.18 V2 - HOTFIX
+### V2 - HOTFIX <sub>(1.16.5, 1.17.1, 1.18.2)</sub>
 > Fixed serverside crashes
 
-### 1.16 V2, 1.17 V2, 1.18 V2
+### V2 <sub>(1.16.5, 1.17.1, 1.18.2)</sub>
 > Fixed issue with partial armor sets.<br>
 > Fixed full armor sets with less than 4 pieces not working.<br>
 > Fixed attributes not getting checked.<br>
@@ -148,15 +139,15 @@
 > Added support for mainHand and offHand SetPieces. These are added the same way as the rest.<br>
 > Added line break after set descriptions.<br>
 
-### 1.16 V1.2, 1.17 V1.2 - HOTFIX
+### V1.2 - HOTFIX <sub>(1.16.5, 1.17.1)</sub>
 > Fixed typo with default leather armorset description.<br>
 > Fixed modded items check - compatibility with mods should now work.<br>
 > Removed alpha test message from console.
 
-### 1.16 V1.1, 1.17 V1.1
+### V1.1 <sub>(1.16.5, 1.17.1)</sub>
 > Bonus value can now be a decimal
 
-### 1.16 V1, 1.17 V1
+### V1 <sub>(1.16.5, 1.17.1)</sub>
 > First release!
 
 ***
