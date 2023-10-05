@@ -23,7 +23,7 @@ Bonus Object
     	<td>name</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>The key of the effect/value. See this list</td>
+        <td>The key of the effect/value. See this [list](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Vanilla-Properties)</td>
         <td></td>
     </tr>
     <tr>
