@@ -18,13 +18,13 @@
 
 ***
 
-### V3.3
+### V3.3 <sub>(1.19.2)</sub>
 > Fixed crash caused by PoiType casting
 
-### V3.2
+### V3.2 <sub>(1.19.2)</sub>
 >  Fixed mixin crash related to PoiTypes
 
-### V3.1
+### V3.1 <sub>(1.19.2)</sub>
 > Fixed compatibility with modded blocks (POI stuff)
 
 ### V3 <sub>(1.19.2)</sub>
