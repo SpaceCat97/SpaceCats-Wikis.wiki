@@ -2,6 +2,26 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armo
 
 ***
 
+# Feature List
+> - Default generated armor sets on first load.
+> - Any amount of armor sets can be created, with any combination (you don't have to specify ALL armor slots)
+> - Multiple set support, a piece of armor can be a part of more than one set
+> - "mixAndMatch" armor pieces, you can have a set be completed by multiple items (more below)
+> - full and partial set bonuses
+> - Tooltips! With shift key interaction
+> - Real-time tooltip update, indicating what armor in the set is currently worn
+> - Potion effect support
+> - Attributes support
+> - Mod support for: potions, attributes and items
+> - Interaction support with other mobs (attack and interact)
+> - Self interaction, apply effects and also apply immunities to effects
+> - Dedicated Curios (Forge only) and Trinkets (Fabric only) Support
+> - LivingEntity support, any living mob can have the bonuses if they have the requirements. This is disabled when you activate performance mode.
+> - Custom tooltips!
+> - Conditions: bonuses can be activated based on specified conditions, such as "in water".
+
+***
+
 # JSON Specification
 
 <table>
