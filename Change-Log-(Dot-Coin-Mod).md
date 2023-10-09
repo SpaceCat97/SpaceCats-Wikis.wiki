@@ -18,15 +18,16 @@
 
 ***
 
-### V1.2 - HOTFIX <sub>(1.16.5, 1.17.1)</sub>
-> Fixed typo with default leather armorset description.<br>
-> Fixed modded items check - compatibility with mods should now work.<br>
-> Removed alpha test message from console.
+### V3 <sub>(1.16.5)</sub>
+> Improved coin textures<br>
+> Added villager trading<br>
+> Added config file (to enable/disable villager trading)<br>
+> Reworked drop rates, now affected by looting
 
-### V1.1 <sub>(1.16.5, 1.17.1)</sub>
-> Bonus value can now be a decimal
+### V2 <sub>(1.16.5)</sub>
+>  Fixed drop tables so that only things killed by the player drops coins (instead of anything that has a loot table)
 
-### V1 <sub>(1.16.5, 1.17.1)</sub>
+### V1 <sub>(1.16.5)</sub>
 > First release!
 
 ***
