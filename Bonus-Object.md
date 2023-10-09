@@ -1,3 +1,9 @@
+# Important notes
+
+- The modifierUUID must be unique, you can use this website to generate one: [https://www.uuidtools.com/minecraft](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.uuidtools.com%252fminecraft)
+
+***
+
 # JSON Specification
 
 <table>
