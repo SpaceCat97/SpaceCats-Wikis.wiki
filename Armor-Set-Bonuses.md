@@ -1,8 +1,22 @@
-# Change Log
-Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
+# Links
 
+<strong>This mod:</strong><br>
 [Curseforge - Forge version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses)<br>
 [Curseforge - Fabric version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses-fabric)
+
+<strong>Required Mods:</strong><br>
+[Architectury](https://curseforge.com/minecraft/mc-mods/architectury-api)
+
+<strong>Optional Mods:</strong><br>
+[Curios (Forge Only)](https://curseforge.com/minecraft/mc-mods/curios)<br>
+[Trinkets (Fabric Only)](https://curseforge.com/minecraft/mc-mods/trinkets)
+
+<strong>Discord:</strong> [Click here](https://discord.gg/R4yaRqr2gN).
+
+***
+
+# Change Log
+Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
 
 ***
 # Notes
