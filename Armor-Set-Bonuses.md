@@ -143,6 +143,10 @@ Need further help? Check out the examples provided, then reach out to me on [dis
     </tr>
 </table>
 
+***
+
+# Examples
+Custom Tooltips - 
 
 ***
 
