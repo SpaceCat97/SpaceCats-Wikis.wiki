@@ -1,7 +1,7 @@
 # Change Log
 Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
 
-[Curseforge - Forge version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses)
+[Curseforge - Forge version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses)<br>
 [Curseforge - Fabric version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses-fabric)
 
 ***
