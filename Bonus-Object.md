@@ -33,22 +33,29 @@
     	<td>modifierUUID</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>MUST be defined if "type"="attribute". This must be unique.</td>
+        <td>MUST be defined if "type"="attribute". <b>This must be unique.</b></td>
         <td></td>
     </tr>
     <tr>
-    	<td>mixAndMatch</td>
-        <td>String Array</td>
+    	<td>description</td>
+        <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Allows for several items in this slot. The string should be an itemKey</td>
+        <td>Set a custom tooltip description for the effect</td>
         <td></td>
     </tr>
     <tr>
-    	<td>mustBeEmpty</td>
-        <td>Boolean</td>
+    	<td>attributeOperation</td>
+        <td>Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>If true, this slot must be empty to apply the bonus</td>
-        <td>false</td>
+        <td>Change how the attribute is modified.<br>0 = "ADDITION"<br>1 = "MULTIPLY_BASE"<br>2 = "MULTIPLY_TOTAL"</td>
+        <td>0 / ADDITION</td>
+    </tr>
+    <tr>
+    	<td>interactionType</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td> Change who the bonus is applied to. Possible values:<br>"self"<br>"attack"<br>"interact"<br>immunity"<br>"aoe" (not yet implemented).</td>
+        <td>Self</td>
     </tr>
 </table>
 
