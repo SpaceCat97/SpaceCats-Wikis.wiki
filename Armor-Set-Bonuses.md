@@ -1,4 +1,15 @@
+# Change Log
 Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
+
+***
+# Notes
+- All modifierUUIDs must be unique. You can use this website to generate a random one: [https://www.uuidtools.com/minecraft](https://www.uuidtools.com/minecraft)
+- The 'mixAndMatch' field is for you to literally mix and match armor slots for a single set.
+- When this mod is first loaded, there will be some examples generated in "config/armorsets" for you to use.
+- To register a new armorset, just throw a new file into "config/armorsets" and configure as you please.
+- If you have any errors, check out the latest.log - it will tell you what's wrong. I will ask you to check this if you ask me for support, so save yourself a step!
+
+Need further help? Check out the examples provided, then reach out to me on [discord](https://discord.gg/R4yaRqr2gN).
 
 ***
 
