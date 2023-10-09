@@ -146,7 +146,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 ***
 
 # Examples
-<u>[All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/ASB)</u>
+[All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/ASB)
 <br>
 - Additional Set Pieces - [https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20additionalSetPieces.json](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20additionalSetPieces.json)
 - Conditions - [https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Conditions.json](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Conditions.json)
