@@ -48,14 +48,42 @@
         <td>Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>Change how the attribute is modified.<br>0 = "ADDITION"<br>1 = "MULTIPLY_BASE"<br>2 = "MULTIPLY_TOTAL"</td>
-        <td>0 / ADDITION</td>
+        <td>0</td>
     </tr>
     <tr>
     	<td>interactionType</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td> Change who the bonus is applied to. Possible values:<br>"self"<br>"attack"<br>"interact"<br>immunity"<br>"aoe" (not yet implemented).</td>
+        <td>Change who the bonus is applied to. Possible values:<br>"self"<br>"attack"<br>"interact"<br>"immunity"<br>"aoe" (not yet implemented).</td>
         <td>Self</td>
+    </tr>
+    <tr>
+    	<td>interactionDuration</td>
+        <td>Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Set a custom duration (in ticks), intended for use when the interactionType is not "self".</td>
+        <td>300</td>
+    </tr>
+    <tr>
+    	<td>hideBonusDescription</td>
+        <td>Boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Hides this bonus entry from the tootip. Useful for secret effects.</td>
+        <td>false</td>
+    </tr>
+    <tr>
+    	<td>onlyImmuneToNewEffects</td>
+        <td>Boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>If set to true, the armor will only stop new effects applying to the character (meaning you can't remove effects by swapping armor)</td>
+        <td>false</td>
+    </tr>
+    <tr>
+    	<td>conditions</td>
+        <td>Condition Array</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>In-game conditions that must be met to trigger the bonus</td>
+        <td></td>
     </tr>
 </table>
 
