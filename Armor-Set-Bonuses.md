@@ -1,6 +1,9 @@
 # Change Log
 Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armor-Set-Bonuses)) for the change log.
 
+[Curseforge - Forge version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses)
+[Curseforge - Fabric version](https://curseforge.com/minecraft/mc-mods/armor-set-bonuses-fabric)
+
 ***
 # Notes
 - All modifierUUIDs must be unique. You can use this website to generate a random one: [https://www.uuidtools.com/minecraft](https://www.uuidtools.com/minecraft)
