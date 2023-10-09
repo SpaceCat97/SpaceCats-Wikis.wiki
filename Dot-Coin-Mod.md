@@ -16,37 +16,56 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Dot-
 
 ***
 # Notes
-- All modifierUUIDs must be unique. You can use this website to generate a random one: [https://www.uuidtools.com/minecraft](https://www.uuidtools.com/minecraft)
-- The 'mixAndMatch' field is for you to literally mix and match armor slots for a single set.
-- When this mod is first loaded, there will be some examples generated in "config/armorsets" for you to use.
-- To register a new armorset, just throw a new file into "config/armorsets" and configure as you please.
-- If you have any errors, check out the latest.log - it will tell you what's wrong. I will ask you to check this if you ask me for support, so save yourself a step!
+- You can disable specific coins. If a coin is disabled, it will be skipped when converting a coin up/down. For example, if gold is disabled, converting iron coins will go straight to platinum and vice-versa.
+- WARNING: Disabling coins will remove it from the loot table, changing the loot weights. Be sure to test and modify them accordingly.
+- <strong>Server admin note:</strong> I have implemented a custom packet that will tell the client what the conversion rate is when they join the server. This should stop any cheaters from overcoming the limit and putting their own configured rate in. If you find someone exploiting this please let me know and provide as much info as possible.
 
 Need further help? Check out the examples provided, then reach out to me on [discord](https://discord.gg/R4yaRqr2gN).
 
 ***
 
 # Feature List
-> - Default generated armor sets on first load.
-> - Any amount of armor sets can be created, with any combination (you don't have to specify ALL armor slots)
-> - Multiple set support, a piece of armor can be a part of more than one set
-> - "mixAndMatch" armor pieces, you can have a set be completed by multiple items (more below)
-> - full and partial set bonuses
-> - Tooltips! With shift key interaction
-> - Real-time tooltip update, indicating what armor in the set is currently worn
-> - Potion effect support
-> - Attributes support
-> - Mod support for: potions, attributes and items
-> - Interaction support with other mobs (attack and interact)
-> - Self interaction, apply effects and also apply immunities to effects
-> - Dedicated Curios (Forge only) and Trinkets (Fabric only) Support
-> - LivingEntity support, any living mob can have the bonuses if they have the requirements. This is disabled when you activate performance mode.
-> - Custom tooltips!
-> - Conditions: bonuses can be activated based on specified conditions, such as "in water".
+> - Copper, Silver, Gold and Platinum coins that can be dropped from any living thing.
+> - A bag and purse to store the coins in.
+> - Modded mobs support (the mod entities must extend LivingEntity).
+> - Extended mod support through configuration.
+> - A wide range of configuration options for you to fine-tune this mod to best suit the theme and gameplay.
+> - Curios slot support. Auto pickup no longer uses curios, no keybinds any more either.
+> - Chest loot support (with configurable amounts).
+> - Coin conversion can be disabled.
+> - A special coin inventory! This 'wallet' should be accessible from any inventory. It can be moved on screen too.
+> - Auto coin pickup that deposits straight in to the wallet.
 
 ***
 
-# JSON Specification
+## Drop Rates
+Coin drop rates are easily configurable and can be changed in the config file. Here are the default values:
+> Copper coin - 65%
+> Silver coin - 24%
+> Gold coin - 8%
+> Platinum coin - 1%
+
+The rarity does not change according to the entity it is dropped from. This means that both a zombie and ender dragon have a 1% chance of dropping the platinum coin.
+
+However, the amount of health the entity has will affect the amount of coins dropped. By default the amount of coins dropped is the entity health / 20 (plus any looting enchantments).
+<strong>Example:</strong> If a mob has 40 health, it will drop 2 coins (40 / 20 = 2).
+
+***
+
+## Conversion Rates
+By default, this is the conversion rate for each coin. This can be changed in the config file.
+> 10 copper coins are equal to 1 silver coin.
+> 10 silver coins are equal to 1 gold coin.
+> 10 gold coins are equal to 1 platinum coin.
+
+<strong>To convert the coins to the next level:</strong> Hold the stack in your hand and right click it (must be in survival).
+<strong>To convert the coins to their previous level:</strong> Hold the stack in your hand and shift + right click.
+
+Coin conversion can be disabled by setting the "conversionRate" option to 0.
+
+***
+
+# Config Specification
 
 <table>
 	<tr>
@@ -57,116 +76,13 @@ Need further help? Check out the examples provided, then reach out to me on [dis
         <th>Default Value</th>
     </tr>
     <tr>
-    	<td>armorSetName</td>
-        <td>String</td>
+    	<td></td>
+        <td></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>The display name</td>
         <td></td>
-    </tr>
-    <tr>
-    	<td>performanceMode</td>
-        <td>Boolean</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>If true, set only applies to players (faster processing)</td>
-        <td>true</td>
-    </tr>
-    <tr>
-    	<td>head</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the head armor slot</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>body</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the body armor slot</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>legs</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the legs armor slot</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>boots</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the boots armor slot</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>mainHand</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the main hand slot (the currently held item)</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>offHand</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">SetPiece Object</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for the off hand slot</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>additionalSetPieces</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/AdditionalSetPieces-Object">AdditionalSetPieces Object Array</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Data for Curios (forge) or Trinkets (fabric) slots</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>partialBonusRequiredAmount</td>
-        <td>Integer</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>How many pieces of a set need to be required to trigger the partial bonuses? Must be less than the amount of pieces the set has. Condition: is "partialSetBonuses" defined?</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>partialSetBonuses</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Bonus-Object">Bonus Object Array</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Bonuses to apply when the partial set conditions are met</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>fullSetBonuses</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Bonus-Object">Bonus Object Array</a></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Bonuses to apply when the set is fully equipped</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td>hideGeneratedTooltip</td>
-        <td>Boolean</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Hides the mod-generated tooltop that appears on set items</td>
-        <td>false</td>
-    </tr>
-    <tr>
-    	<td>customTooltips</td>
-        <td>String Array</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Adds custom lines to the tooltips of items that are a part of this set (normally used alongside "hideGeneratedTooltip")</td>
         <td></td>
     </tr>
 </table>
-
-***
-
-# Examples
-[All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/ASB)
-<br>
-- Additional Set Pieces - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20additionalSetPieces.json)
-- Conditions - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Conditions.json)
-- Custom Tooltips - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Custom%20Tooltips.json)
-- Hide Bonus Description - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20hideBonusDescription.json)
-- Immunity - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Immunity.json)
-
 
 ***
 
