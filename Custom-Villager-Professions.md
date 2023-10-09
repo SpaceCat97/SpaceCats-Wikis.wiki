@@ -78,6 +78,8 @@ You can find an example resource pack below.
 [All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/CVP)
 <br>
 - JSON Config - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVP/Example%20Profession.json)
+- Florist Config - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVP/florist.json)
+- Florist Resource Pack - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVP/Florist%20Resource%20Pack.zip)
 
 ***
 
