@@ -80,7 +80,7 @@
     </tr>
     <tr>
     	<td>conditions</td>
-        <td>Condition Array</td>
+        <td>[Condition](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Condition-Object) Array</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>In-game conditions that must be met to trigger the bonus</td>
         <td></td>
