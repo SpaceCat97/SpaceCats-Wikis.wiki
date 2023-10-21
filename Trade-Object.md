@@ -85,6 +85,13 @@
         <td>The villager level that this trade belongs to. You can only specify 1-5 (inclusive) unless you have a mod that changes this</td>
         <td></td>
     </tr>
+    <tr>
+    	<td>UTID</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>The Unique Trade ID. This is used to identify the trade in commands. If undefined it will auto-generate on mod load</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
