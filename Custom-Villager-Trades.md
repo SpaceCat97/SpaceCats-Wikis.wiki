@@ -18,6 +18,14 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Cust
 # Notes
 - If you have any errors, check out the latest.log - it will tell you what's wrong. I will ask you to check this if you ask me for support, so save yourself a step!
 - You can find a list of vanilla trades [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Vanilla-Professions)
+- This mod does not give you the option to create trades for villagers who have no profession/unemployed.
+- This mod does not increase the number of trades a villager can have.
+- Your trade is not guaranteed to appear every time - this is because of the trade pools. You can however remove existing trades.
+- If you are unsure what the item ID is, press f3+h ingame to enable tooltips and hover over the item you want to add.
+- If you have any problems launching the game with a custom config, please first start the game without a config and see if it goes to the title screen. If it does then your config is not formatted correctly. There will also be an error message in the console/log if it is caused by custom villager trades.
+- If you remove a trade that a villager already has, the villager will still keep that trade because it is stored in the NBT.
+- The wanderer must have a minimum of 5 "common" and 1 "rare" trades.
+- You can see commands and their formatting [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/CVT-Commands)
 
 Need further help? Check out the examples provided, then reach out to me on [discord](https://discord.gg/R4yaRqr2gN).
 
