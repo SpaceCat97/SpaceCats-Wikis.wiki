@@ -84,7 +84,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
     </tr>
     <tr>
     	<td>trades</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object">(Trade Object Array)[https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Trade-Object]</a></td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Trade-Object">Trade Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
         <td>Each entry in this array will define a trade</td>
         <td></td>
