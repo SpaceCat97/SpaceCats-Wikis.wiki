@@ -17,6 +17,7 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Cust
 ***
 # Notes
 - If you have any errors, check out the latest.log - it will tell you what's wrong. I will ask you to check this if you ask me for support, so save yourself a step!
+- You can find a list of vanilla trades [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Vanilla-Professions)
 
 Need further help? Check out the examples provided, then reach out to me on [discord](https://discord.gg/R4yaRqr2gN).
 
