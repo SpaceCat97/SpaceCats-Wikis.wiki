@@ -8,21 +8,21 @@ Set the following value:
 
 Doing this will tell the mod to search for **all** effects and apply one of them at the specified level.
 
-This is also the case where you would use the `blacklistedEffects` field.
+This is also the case where you would use the `blacklistedPotionKeys` field.
 
 ## Option 2 - Semi-Random
 If you would like to have the mod choose from a predefined list, you can put multiple effectKeys and separate them with `#`.
 
-`"effectKey": "minecraft:feather_falling#minecraft:protection#minecraft:fire_protection"`
+`"effectKey": "minecraft:slow_falling#minecraft:speed#minecraft:haste"`
 
-This example would choose either feather falling, protection or fire protection.
+This example would choose either slow falling, speed or haste.
 
 ## Option 3 - Advanced Semi-Random
-The mod will look at the enchantments objects in this field and choose one of them.
+The mod will look at the effects objects in this field and choose one of them.
 
-The benefit of using this to the normal "semi-random" method is that you can also set enchantment levels per-enchantment (instead of using one level for all).
+The benefit of using this to the normal "semi-random" method is that you can also set effect levels per-effect (instead of using one level for all).
 
-This will add enchantments alongside any defined objects in the "enchantments" field. Meaning you can have both defined and random enchantments on the same item.
+This will add effects alongside any defined objects in the "effects" field. Meaning you can have both defined and random effects on the same item.
 
 ***
 
