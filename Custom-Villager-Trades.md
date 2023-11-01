@@ -33,7 +33,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 
 # Feature List
 > - A fully customizable trade creation system where you can define basic or advanced trades using JSON.
-> Modify trades for any profession using a simple named config file (including the nitwit).
+> - Modify trades for any profession using a simple named config file (excluding the nitwit).
 > - You can set "global" trades, these will be applied to any villager that can trade (call the config file "all.json")
 > - Trades can be applied based on level.
 > - All aspects of the trade can be modified (trade experience, discounts, etc.)
@@ -109,7 +109,17 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 - Hide Bonus Description - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20hideBonusDescription.json)
 - Immunity - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Immunity.json)
 
+***
 
+# Help/Debugging
+If your config entry is not created properly, the mod will throw a warning explaining what is wrong with that entry. It will then try to add the rest of the trades. This is an example of what you would see if there is a problem:<br>
+`[14:26:03] [Worker-Main-9/INFO] [customvillagertrades/]: Checking custom villager trades...`<br>
+`[14:26:03] [Worker-Main-9/WARN] [customvillagertrades/]: Unable to add a custom trade! Reason: item/block does not exist - dotcoinmod:ironcoin`<br>
+`[14:26:03] [Worker-Main-9/INFO] [customvillagertrades/]: Check complete!`
+
+If you don't know the JSON language, please take the time to learn it before coming to me with problems - it is an easy language to learn, read and understand.
+
+If you are having any more issues, you can create a ticket for help on this wiki (click "issues" at the top of the page).
 ***
 
 <a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
