@@ -1,5 +1,7 @@
 You can apply effects in the same way that you apply enchantments. They can be applied in 3 different ways.
 
+**Effects can only be applied to potions, splash potions, lingering potions, suspicious stew and anything else that applies potion effects in vanilla minecraft.**
+
 All examples can be found at the bottom of the [main CVT page](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Custom-Villager-Trades).
 
 ## Option 1 - True Random
