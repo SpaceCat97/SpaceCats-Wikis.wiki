@@ -103,11 +103,20 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 # Examples
 [All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/ASB)
 <br>
-- Additional Set Pieces - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20additionalSetPieces.json)
-- Conditions - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Conditions.json)
-- Custom Tooltips - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Custom%20Tooltips.json)
-- Hide Bonus Description - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20hideBonusDescription.json)
-- Immunity - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20-%20Immunity.json)
+- Normal Trade - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Normal%20Trade.json)
+- MultiOffer - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20MultiOffer.json)
+- Basic NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Basic%20NBT)
+- Advanced NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Advanced%20NBT)
+- Random Enchantment - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Random%20Enchantment)
+- Blacklisted Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Blacklisted%20Enchantments.json)
+- Semi-Random Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Semi-Random%20Enchantments.json)
+- Advanced Semi-Random Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Advanced%20Semi-Random%20Enchantments.json)
+- Potion - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Potion.json)
+- Blacklisted Effects - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Blacklisted%20Effects.json)
+- Suspicious Stew - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Suspicious%20Stew.json)
+- Map - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Map.json)
+- Tipped Arrows - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Tipped%20Arrows)
+- Wanderer - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Wanderer.json)
 
 ***
 
