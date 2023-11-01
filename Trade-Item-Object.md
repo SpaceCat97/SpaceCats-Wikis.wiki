@@ -78,6 +78,34 @@
         <td>These effects will be applied to the object. Primarily used for potions</td>
         <td></td>
     </tr>
+    <tr>
+    	<td>blacklistedEffects</td>
+        <td>String Array</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>These effects will be avoided when applying random effects to the object. This should be a list of item keys</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>nbtTags</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Basic-NBT-Object">Basic NBT Object Array</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>You can define any NBTs you like, this is a very basic input and it is recommended you use the advanced method below</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>advancedNBTData</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>This can be used alongside nbtTags. This should be a stringified JSON if the nbt data you want to include. All quotes inside must be escaped (by putting a backslash before the quote \" )</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>mapStructure</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Currently broken, don't use</td>
+        <td></td>
+    </tr>
 
 
 </table>
