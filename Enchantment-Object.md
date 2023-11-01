@@ -33,4 +33,4 @@
 
 ***
 
-<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Trade-Object"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
+<a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Trade-Item-Object"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
