@@ -93,9 +93,9 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 
 ***
 # Additional information
-[Random Enchantments](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Random-Enchantments)
-[Effects](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Effects)
-[Specific Items](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Specific-Items)
+[Random Enchantments](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Random-Enchantments)<br>
+[Effects](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Effects)<br>
+[Specific Items](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Specific-Items)<br>
 [Wanderer Trades](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Wanderer-Trades)
 
 ***
