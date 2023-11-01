@@ -92,6 +92,13 @@
         <td>The Unique Trade ID. This is used to identify the trade in commands. If undefined it will auto-generate on mod load</td>
         <td></td>
     </tr>
+    <tr>
+    	<td>isRare</td>
+        <td>boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
+        <td>This is only for the wanderer and will have no effect on other trades. By default the wanderer generates with 5 common and 1 rare offers</td>
+        <td>false</td>
+    </tr>
 </table>
 
 ***
