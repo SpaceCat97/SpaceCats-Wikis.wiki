@@ -12,7 +12,7 @@
     	<td>itemKey</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Eg. _minecraft:dirt_</td>
+        <td>Eg. <i>minecraft:dirt</i></td>
         <td></td>
     </tr>
     <tr>
@@ -40,14 +40,14 @@
     	<td>priceModifier</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>This should only be used inside a _multiOffer_ object. It will change the amount of the request item (this can be negative)</td>
+        <td>This should only be used inside a <i>multiOffer</i> object. It will change the amount of the request item (this can be negative)</td>
         <td></td>
     </tr>
     <tr>
     	<td>priceModifierAdditional</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>This should only be used inside a _multiOffer_ object. It will change the amount of the additionalRequest item (this can be negative)</td>
+        <td>This should only be used inside a <i>multiOffer</i> object. It will change the amount of the additionalRequest item (this can be negative)</td>
         <td></td>
     </tr>
     <tr>
