@@ -54,8 +54,8 @@ However, the amount of health the entity has will affect the amount of coins dro
 
 ## Conversion Rates
 By default, this is the conversion rate for each coin. This can be changed in the config file.
-> 10 copper coins are equal to 1 silver coin.
-> 10 silver coins are equal to 1 gold coin.
+> 10 copper coins are equal to 1 silver coin.<br>
+> 10 silver coins are equal to 1 gold coin.<br>
 > 10 gold coins are equal to 1 platinum coin.
 
 <strong>To convert the coins to the next level:</strong> Hold the stack in your hand and right click it (must be in survival).
@@ -63,23 +63,46 @@ By default, this is the conversion rate for each coin. This can be changed in th
 
 Coin conversion can be disabled by setting the "conversionRate" option to 0.
 
+You can also disable specific coins. If a coin is disabled, it will be skipped when converting up/down.
+> For example, if gold is disabled then an iron coin would convert straight to platinum (and vice-versa).
+
+WARNING: Disabling specific coins will remove them from the loot table, changing the loot weights. Be sure to test and modify the weights accordingly.
+
+<i>Server admin note: I have implemented a custom packet that will tell the client what the conversion rate is when they join the server. This should stop any cheaters from overcoming the limit and putting their own configured rate in. If you find someone exploiting this please let me know and provide as much info as possible. I'll do my best to fix it!</i>
+
 ***
 
 # Config Specification
 
 <table>
-	<tr>
+    <tr>
     	<th>Field Name</th>
         <th>Data Type</th>
-        <th>Required</th>
         <th>Description</th>
         <th>Default Value</th>
     </tr>
     <tr>
-    	<td></td>
+    	<td>coinConfig</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/CoinConfig-Object">CoinConfig Object</a></td>
+        <td>An object containing settings directly related to coins</td>
         <td></td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
+    </tr>
+    <tr>
+    	<td>loot</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Loot-Object">Loot Object</a></td>
+        <td>An object containing settings directly related to loot</td>
         <td></td>
+    </tr>
+    <tr>
+    	<td>entities</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Entities-Object">Entities Object</a></td>
+        <td>An object containing settings directly related to entities</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>gui</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Gui-Object">GuiObject</a></td>
+        <td>An object containing settings directly related to the gui</td>
         <td></td>
     </tr>
 </table>
