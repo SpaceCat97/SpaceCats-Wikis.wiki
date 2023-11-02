@@ -40,9 +40,9 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 
 ## Drop Rates
 Coin drop rates are easily configurable and can be changed in the config file. Here are the default values:
-> Copper coin - 65%
-> Silver coin - 24%
-> Gold coin - 8%
+> Copper coin - 65%<br>
+> Silver coin - 24%<br>
+> Gold coin - 8%<br>
 > Platinum coin - 1%
 
 The rarity does not change according to the entity it is dropped from. This means that both a zombie and ender dragon have a 1% chance of dropping the platinum coin.
