@@ -109,4 +109,11 @@ WARNING: Disabling specific coins will remove them from the loot table, changing
 
 ***
 
+# Examples
+[All available examples](https://github.com/SpaceCat97/SpaceCats-Wikis/tree/main/DCM)
+<br>
+- Default Config - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/DCM/dcm.json)
+
+***
+
 <a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki"><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/back.png" width="200"></a>
