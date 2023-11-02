@@ -71,6 +71,34 @@ WARNING: Disabling specific coins will remove them from the loot table, changing
 <i>Server admin note: I have implemented a custom packet that will tell the client what the conversion rate is when they join the server. This should stop any cheaters from overcoming the limit and putting their own configured rate in. If you find someone exploiting this please let me know and provide as much info as possible. I'll do my best to fix it!</i>
 
 ***
+# Config Notes
+## minimumHealthDroprateMultiplier
+This is the minimum health required for an entity to have for it to drop multiple coins. By default it is 20 ( each number is half a heart, so 20 = 10 hearts). Here is the math:
+> If the mob health is greater than minimumHealthDroprateMultiplier:<br>
+> Coins dropped = minimumHealthDroprateMultiplier / 2<br>
+> Coins dropped will then get rounded to the lowest multiple of 10.<br>
+> If the mob health is less than minimumHealthDropRateMultiplier: One coin will be dropped.
+
+## Coin drop rarities
+These can be affected by the entity health. By default this is <strong>disabled</strong>.
+The mob health is checked with whatever config options you set.
+Depending on the <i>healthBoost</i> value, it will decide on the weights for the coin drop rates:
+* Copper - no change
+* Silver - Copper rate is decreased, silver is increased
+* Gold - Copper and silver rate is decreased, gold is increased
+* Platinum - All rates are decreased, apart from platinum which is increased.
+
+Here is the math:
+> The mob health is compared to the healthBoost value, this determines what kind of coin it is more likely to drop.<br>
+> (Mob health / 10), this value is then rounded down to the nearest multiple of 10.<br>
+> Examples (using the default configuration):<br>
+> * A mob with 32 health would increase iron drop rate by 3 and decrease copper by 3.<br>
+> * A mob with 78 health would increase gold drop rate by 7 and decrease lower ones by 7.<br>
+> * A mob with 125 health would increase diamond drop rate by 12 and decrease lower ones by 12.
+
+Please note that the coin drop rarity feature is an experimental feature and will need to be tested if you change the values. The default numbers are experimental.
+
+***
 
 # Config Specification
 
