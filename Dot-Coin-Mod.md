@@ -36,6 +36,23 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 > - A special coin inventory! This 'wallet' should be accessible from any inventory. It can be moved on screen too.
 > - Auto coin pickup that deposits straight in to the wallet.
 
+
+***
+## Inventory Coin Slots (Wallet)
+As of version 12, there is a wallet accessible through almost any gui/inventory.
+
+Please note, it is by design that the coin slots are not visible in creative.
+
+How to use:
+* Left click to withdraw 32, shift + left click to withdraw 64, right click to withdraw 1
+* Deposit by placing the coins in to the slots with mouse.
+
+There is a limit of 999 per slot (configurable) - No auto conversion
+
+Auto pickup now goes straight to slots. This can be disabled in config.
+
+Position of GUI is remembered in config (across worlds).
+
 ***
 
 ## Drop Rates
@@ -71,15 +88,15 @@ WARNING: Disabling specific coins will remove them from the loot table, changing
 <i>Server admin note: I have implemented a custom packet that will tell the client what the conversion rate is when they join the server. This should stop any cheaters from overcoming the limit and putting their own configured rate in. If you find someone exploiting this please let me know and provide as much info as possible. I'll do my best to fix it!</i>
 
 ***
-# Config Notes
-## minimumHealthDroprateMultiplier
+## Config Notes
+### minimumHealthDroprateMultiplier
 This is the minimum health required for an entity to have for it to drop multiple coins. By default it is 20 ( each number is half a heart, so 20 = 10 hearts). Here is the math:
 > If the mob health is greater than minimumHealthDroprateMultiplier:<br>
 > Coins dropped = minimumHealthDroprateMultiplier / 2<br>
 > Coins dropped will then get rounded to the lowest multiple of 10.<br>
 > If the mob health is less than minimumHealthDropRateMultiplier: One coin will be dropped.
 
-## Coin drop rarities
+### Coin drop rarities
 These can be affected by the entity health. By default this is <strong>disabled</strong>.
 The mob health is checked with whatever config options you set.
 Depending on the <i>healthBoost</i> value, it will decide on the weights for the coin drop rates:
