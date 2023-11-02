@@ -67,7 +67,6 @@
         <td>If the health is greater than this number (and healthDroprates are enabled), a platinum coin is more likely to drop</td>
         <td>80</td>
     </tr>
-
     <tr>
     	<td>lootingBonusMax</td>
         <td>Whole Number</td>
