@@ -105,9 +105,9 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 <br>
 - Normal Trade - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Normal%20Trade.json)
 - MultiOffer - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20MultiOffer.json)
-- Basic NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Basic%20NBT)
-- Advanced NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Advanced%20NBT)
-- Random Enchantment - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Random%20Enchantment)
+- Basic NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Basic%20NBT.json)
+- Advanced NBT - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Advanced%20NBT.json)
+- Random Enchantment - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Random%20Enchantment.json)
 - Blacklisted Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Blacklisted%20Enchantments.json)
 - Semi-Random Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Semi-Random%20Enchantments.json)
 - Advanced Semi-Random Enchantments - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Advanced%20Semi-Random%20Enchantments.json)
@@ -115,7 +115,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 - Blacklisted Effects - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Blacklisted%20Effects.json)
 - Suspicious Stew - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Suspicious%20Stew.json)
 - Map - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Map.json)
-- Tipped Arrows - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Tipped%20Arrows)
+- Tipped Arrows - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Tipped%20Arrows.json)
 - Wanderer - [link](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/CVT/Example%20-%20Wanderer.json)
 
 ***
