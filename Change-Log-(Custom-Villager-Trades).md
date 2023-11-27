@@ -18,6 +18,10 @@
 
 ***
 
+### V21 <sub>(1.20.2, 1.20.1, 1.19.2, 1.18.2, 1.16.5)</sub>
+> Backported the latest version of the mod<br>
+> Fixed /exportCVT command to export correct request amounts
+
 ### V20 <sub>(1.19.2)</sub>
 > Added an internal property to all custom trades: UTID (Unique Trade ID)<br>
 > - You do not need to put this in your config file. The mod will automatically add one
