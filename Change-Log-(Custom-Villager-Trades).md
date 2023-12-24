@@ -3,15 +3,15 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>20.0</td>
+    <td>21.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
-    <td>1.19.2</td>
+    <td>1.20.2</td>
   </tr>
   <tr>
     <th>LTS Minecraft Version(s):</th>
-    <td>N/A</td>
+    <td>1.16.5, 1.18.2, 1.19.2</td>
   </tr>
 </table>
 <i>"LTS" means "Long Term Support" - these versions will be maintained for bugfixes, but may not contain the latest features.</i>
