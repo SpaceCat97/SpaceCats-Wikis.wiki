@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>21.0</td>
+    <td>22.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
@@ -11,12 +11,15 @@
   </tr>
   <tr>
     <th>LTS Minecraft Version(s):</th>
-    <td>1.16.5, 1.18.2, 1.19.2</td>
+    <td>1.16.5, 1.18.2, 1.19.2, 1.20.1</td>
   </tr>
 </table>
 <i>"LTS" means "Long Term Support" - these versions will be maintained for bugfixes, but may not contain the latest features.</i>
 
 ***
+
+### V22 <sub>(1.20.2, 1.20.1, 1.19.2, 1.18.2, 1.16.5)</sub>
+> Added error logging to chat - this should help those who struggle to read the latest.log
 
 ### V21 <sub>(1.20.2, 1.20.1, 1.19.2, 1.18.2, 1.16.5)</sub>
 > Backported the latest version of the mod<br>
