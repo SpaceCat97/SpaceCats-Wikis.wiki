@@ -155,7 +155,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
     	<td>customTooltips</td>
         <td>String Array</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Adds custom lines to the tooltips of items that are a part of this set (normally used alongside "hideGeneratedTooltip")</td>
+        <td>Adds custom lines to the tooltips of items that are a part of this set (normally used alongside "hideGeneratedTooltip"). This can be a translation key if you'd like to use your own lang file.</td>
         <td></td>
     </tr>
 </table>
