@@ -12,14 +12,14 @@
     	<td>type</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"</td>
+        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"<br>"inBiome"</td>
         <td></td>
     </tr>
     <tr>
     	<td>extra</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>If "type"="onBlock" then you must specify the block key in this field (eg. minecraft:dirt)</td>
+        <td>If "type"="onBlock" then you must specify the block key in this field (eg. minecraft:dirt)<br>If "type"="inBiome" then you must specify the biome key in this field (eg. minecraft:plains)</td>
         <td></td>
     </tr>
 </table>
