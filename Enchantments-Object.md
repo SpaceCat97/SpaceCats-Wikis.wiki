@@ -26,7 +26,7 @@
     	<td>minLevel</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>What is the minimum level the enchantment can be? If undeclared then the level won't be checked</td>
+        <td>What is the minimum level the enchantment can be? If undeclared then the level won't be checked. If you don't declare the maxLevel then a specific level is checked instead of a range</td>
         <td></td>
     </tr>
     <tr>
