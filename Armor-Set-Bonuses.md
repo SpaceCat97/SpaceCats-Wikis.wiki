@@ -21,6 +21,7 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Armo
 ***
 # Notes
 - All modifierUUIDs must be unique. You can use this website to generate a random one: [https://www.uuidtools.com/minecraft](https://www.uuidtools.com/minecraft)
+- As of version 11 of the mod, you can modify the tooltips through translation files. [Example](https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/en_us.json)
 - The 'mixAndMatch' field is for you to literally mix and match armor slots for a single set.
 - When this mod is first loaded, there will be some examples generated in "config/armorsets" for you to use.
 - To register a new armorset, just throw a new file into "config/armorsets" and configure as you please.
