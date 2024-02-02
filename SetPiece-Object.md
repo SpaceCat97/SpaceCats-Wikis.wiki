@@ -31,7 +31,7 @@
     </tr>
     <tr>
     	<td>enchantments</td>
-        <td><a href=["https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/SetPiece-Object](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Enchantments-Object)">Enchantments Object Array</a></td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Enchantments-Object">Enchantments Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>An array of enchantments that should/shouldn't be a part of the armor set</td>
         <td></td>
