@@ -12,7 +12,7 @@
     	<td>shouldHave</td>
         <td>Boolean</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Should this item have the enchantment (true) or should it not have the enchantment (false)</td>
+        <td>Should this item have the enchantment (true) or should it not have the enchantment (false). If false, levels will not be checked</td>
         <td>true</td>
     </tr>
     <tr>
