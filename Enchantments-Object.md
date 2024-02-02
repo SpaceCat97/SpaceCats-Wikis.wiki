@@ -25,16 +25,16 @@
     <tr>
     	<td>minLevel</td>
         <td>Whole Number</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>What is the minimum level the enchantment can be?</td>
-        <td>0</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>What is the minimum level the enchantment can be? If undeclared then the level won't be checked</td>
+        <td></td>
     </tr>
     <tr>
     	<td>maxLevel</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
         <td>What is the maximum level the enchantment can be? If you don't declare this value, it will be the same as the minimum level, meaning that the level of the enchantment must be one specific level instead of a range</td>
-        <td>minLevel</td>
+        <td></td>
     </tr>
 </table>
 
