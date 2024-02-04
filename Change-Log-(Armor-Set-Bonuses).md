@@ -18,6 +18,10 @@
 
 ***
 
+### 10.2 <sub>(1.16.5, 1.18.2, 1.19.2)</sub>
+> Fixed armor set detection.<br>
+> Fixed amount of loaded/error sets reporting.
+
 ### 10.1 - HOTFIX <sub>(1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.20.2)</sub>
 > Fixed mainHand validation logic.<br>
 > Added another message to log detailing number of armor sets loaded and how many failed.
