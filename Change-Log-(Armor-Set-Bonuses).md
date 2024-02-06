@@ -3,11 +3,11 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>10.1</td>
+    <td>11.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
-    <td>1.20.1, 1.20.2</td>
+    <td>1.20+</td>
   </tr>
   <tr>
     <th>LTS Minecraft Version(s):</th>
