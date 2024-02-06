@@ -18,6 +18,16 @@
 
 ***
 
+### 11.0 <sub>(1.20+)</sub>
+> Added new condition: In specific biome<br>
+> Added check for enchantments<br>
+> Changed all tooltips to use translation files. You can now translate!<br>- Bonus descriptions and custom tooltips also support translation keys.<br>- Take a look at this feature, even if you use english it allows you to change some of the tooltip text<br>
+> Fixed armor set detection<br>
+> Fixed amount of loaded/error sets reporting<br>
+> Fabric only - changed how tooltips are added, should improve mod compatibility<br>
+> Improved error reporting - config issues now also appear ingame
+
+
 ### 10.2 <sub>(1.16.5, 1.18.2, 1.19.2)</sub>
 > Fixed armor set detection.<br>
 > Fixed amount of loaded/error sets reporting.
