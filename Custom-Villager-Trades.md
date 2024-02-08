@@ -83,6 +83,27 @@ Need further help? Check out the examples provided, then reach out to me on [dis
         <td>false</td>
     </tr>
     <tr>
+    	<td>maxTrades</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Define a custom amount of trades the villager can have per-level</td>
+        <td>2</td>
+    </tr>
+    <tr>
+    	<td>maxCommonTrades</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>WANDERER ONLY - Define a custom amount of common trades the wander can have</td>
+        <td>5</td>
+    </tr>
+    <tr>
+    	<td>maxRareTrades</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>WANDERER ONLY - Define a custom amount of rare trades the wander can have</td>
+        <td>1</td>
+    </tr>
+    <tr>
     	<td>trades</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Trade-Object">Trade Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
