@@ -3,20 +3,26 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>22.0</td>
+    <td>23.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
-    <td>1.20.2</td>
+    <td>1.20+</td>
   </tr>
   <tr>
     <th>LTS Minecraft Version(s):</th>
-    <td>1.16.5, 1.18.2, 1.19.2, 1.20.1</td>
+    <td>1.16.5, 1.18.2, 1.19.2</td>
   </tr>
 </table>
 <i>"LTS" means "Long Term Support" - these versions will be maintained for bugfixes, but may not contain the latest features.</i>
 
 ***
+
+### V23 <sub>(1.20+, 1.19.2, 1.18.2, 1.16.5)</sub>
+> Reworked trade replacement for better mod compatibility<br>
+> Added "maxTrades" for villagers<br>
+> Added "maxCommonTrades" and "maxRareTrades" for wanderer. Note that this only works when "removeOtherTrades" = true<br>
+> Fixed wanderer trade check throwing an error when trying to add without replacing trades.
 
 ### V22 <sub>(1.20.2, 1.20.1, 1.19.2, 1.18.2, 1.16.5)</sub>
 > Added error logging to chat - this should help those who struggle to read the latest.log
