@@ -18,6 +18,12 @@
 
 ***
 
+### 12.0 <sub>(1.20+)</sub>
+> Fixed conditions not appearing on tooltips (despite applying correctly)<br>
+> Fixed custom descriptions hiding the conditions tooltip text<br>
+> Added "tooltipDescription" property for conditions, allows you to specifically override the conditions text with your own string/translation key<br>
+> Added new conditions: Time Range, Moon Phase
+
 ### 11.0 <sub>(1.20+)</sub>
 > Added new condition: In specific biome<br>
 > Added check for enchantments<br>
