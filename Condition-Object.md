@@ -16,6 +16,13 @@
         <td></td>
     </tr>
     <tr>
+        <td>tooltipDescription</td>
+        <td>String</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Specifically override the conditions text with your own string/translation key.</td>
+        <td></td>
+    </tr>
+    <tr>
     	<td>extra</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
