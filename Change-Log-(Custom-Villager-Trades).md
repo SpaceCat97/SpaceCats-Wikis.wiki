@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>23.0</td>
+    <td>24.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
@@ -18,11 +18,14 @@
 
 ***
 
+### V24 <sub>(1.20+, 1.19.2, 1.18.2, 1.16.5)</sub>
+> Fixed un-modified professions not returning any trades
+
 ### V23 <sub>(1.20+, 1.19.2, 1.18.2, 1.16.5)</sub>
 > Reworked trade replacement for better mod compatibility<br>
 > Added "maxTrades" for villagers<br>
 > Added "maxCommonTrades" and "maxRareTrades" for wanderer. Note that this only works when "removeOtherTrades" = true<br>
-> Fixed wanderer trade check throwing an error when trying to add without replacing trades.
+> Fixed wanderer trade check throwing an error when trying to add without replacing trades
 
 ### V22 <sub>(1.20.2, 1.20.1, 1.19.2, 1.18.2, 1.16.5)</sub>
 > Added error logging to chat - this should help those who struggle to read the latest.log
