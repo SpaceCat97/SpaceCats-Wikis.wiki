@@ -16,6 +16,13 @@
         <td></td>
     </tr>
     <tr>
+    	<td>inverted</td>
+        <td>Boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>If set to true, the bonus will apply when the condition is NOT met</td>
+        <td>false</td>
+    </tr>
+    <tr>
         <td>tooltipDescription</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
