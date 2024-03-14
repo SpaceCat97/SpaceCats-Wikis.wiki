@@ -46,7 +46,7 @@
     	<td>description</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Set a custom tooltip description for the effect. This can be a translation key if you'd like to use your own lang file.</td>
+        <td>Set a custom tooltip description for the effect. This can be a translation key if you'd like to use your own lang file. If defined as an empty string, the description will not be added to the tooltip</td>
         <td></td>
     </tr>
     <tr>
