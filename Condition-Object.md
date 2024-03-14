@@ -12,7 +12,7 @@
     	<td>type</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"<br>"inBiome"<br>"timeRange"<br>"moonPhase"</td>
+        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"<br>"inBiome"<br>"timeRange"<br>"moonPhase"<br>"inDimension"</td>
         <td></td>
     </tr>
     <tr>
@@ -33,7 +33,7 @@
     	<td>extra</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>If "type"="onBlock" then you must specify the block key in this field (eg. minecraft:dirt)<br><br>If "type"="inBiome" then you must specify the biome key in this field (eg. minecraft:plains)<br><br>If "type"="timeRange" then you must specify the time range in ticks, using a comma to separate them. Make sure there are no spaces. (eg. "0,10000")<br><br>If "type"="moonPhase" then you must specify one of the following:<br> - full<br> - waninggibbous<br> - lastquarter<br> - waningcresent<br> - new<br> - waxingcresent<br> - firstquarter<br> - waxinggibbous</td>
+        <td>If "type"="onBlock" then you must specify the block key in this field (eg. minecraft:dirt)<br><br>If "type"="inBiome" then you must specify the biome key in this field (eg. minecraft:plains)<br><br>If "type"="inDimension" then you must specify the dimension key in this field (eg. minecraft:overworld)<br><br>If "type"="timeRange" then you must specify the time range in ticks, using a comma to separate them. Make sure there are no spaces. (eg. "0,10000")<br><br>If "type"="moonPhase" then you must specify one of the following:<br> - full<br> - waninggibbous<br> - lastquarter<br> - waningcresent<br> - new<br> - waxingcresent<br> - firstquarter<br> - waxinggibbous</td>
         <td></td>
     </tr>
 </table>
