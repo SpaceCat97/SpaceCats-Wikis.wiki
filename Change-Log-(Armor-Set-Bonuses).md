@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th>Current Mod Version:</th>
-    <td>11.0</td>
+    <td>13.0</td>
   </tr>
   <tr>
     <th>Current Minecraft Version(s):</th>
@@ -17,6 +17,18 @@
 <i>"LTS" means "Long Term Support" - these versions will be maintained for bugfixes, but may not contain the latest features.</i>
 
 ***
+
+### 13.0 <sub>(1.16.5, 1.18.2, 1.19.2, 1.20+)</sub>
+> Added "inverted" option to conditions. If set to true, the bonus will apply when the condition is NOT met<br>
+> Added "indimension" condition. Works the same as "inbiome" except it is for dimensions<br>
+> Improved tooltip display - if description field is declared but empty, it will not add anything to the tooltip<br>
+> Fixed moon phase condition check<br>
+> Fixed moon phase condition tooltip text<br>
+> Fixed time condition check<br>
+> Reworked internal code for better backwards-compatibility<br>
+> Reworked translation code to make it more efficient<br>
+> Backported V13 to LTS versions. Please note that the inBiome condition **is not available in 1.16.5**
+
 
 ### 12.0 <sub>(1.20+)</sub>
 > Fixed conditions not appearing on tooltips (despite applying correctly)<br>
