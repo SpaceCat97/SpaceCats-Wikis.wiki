@@ -51,6 +51,27 @@
         <td></td>
     </tr>
     <tr>
+    	<td>customColourR</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Used for potions and tipped arrows. The RGB red value (0-255)</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>customColourG</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Used for potions and tipped arrows. The RGB green value (0-255)</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>customColourB</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Used for potions and tipped arrows. The RGB blue value (0-255)</td>
+        <td></td>
+    </tr>
+    <tr>
     	<td>enchantments</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Enchantment-Object">Enchantment Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
