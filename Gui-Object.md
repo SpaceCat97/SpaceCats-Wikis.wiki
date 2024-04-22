@@ -16,13 +16,13 @@
     <tr>
     	<td>walletGuiPos</td>
         <td>String</td>
-        <td>Where should wallet GUI appear? **Possible values:** top, mid, bottom</td>
+        <td>Where should wallet GUI appear? <strong>Possible values:</strong> top, mid, bottom</td>
         <td>mid-left</td>
     </tr>
     <tr>
     	<td>walletGuiAxis</td>
         <td>String</td>
-        <td>On what side of the inventory should the wallet GUI appear? **Possible values:** left, right, top, bottom</td>
+        <td>On what side of the inventory should the wallet GUI appear? <strong>Possible values:</strong> left, right, top, bottom</td>
         <td>mid-left</td>
     </tr>
     <tr>
