@@ -14,16 +14,16 @@
         <td>true</td>
     </tr>
     <tr>
-    	<td>walletGuiX</td>
-        <td>Whole Number</td>
-        <td>Where should wallet GUI appear? It can be moved ingame</td>
-        <td></td>
+    	<td>walletGuiPos</td>
+        <td>String</td>
+        <td>Where should wallet GUI appear? **Possible values:** top, mid, bottom</td>
+        <td>mid-left</td>
     </tr>
     <tr>
-    	<td>walletGuiY</td>
-        <td>Whole Number</td>
-        <td>Where should wallet GUI appear? It can be moved ingame</td>
-        <td></td>
+    	<td>walletGuiAxis</td>
+        <td>String</td>
+        <td>On what side of the inventory should the wallet GUI appear? **Possible values:** left, right, top, bottom</td>
+        <td>mid-left</td>
     </tr>
     <tr>
     	<td>walletMaxSlotSize</td>
