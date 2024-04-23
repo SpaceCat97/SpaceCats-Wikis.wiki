@@ -18,6 +18,16 @@
 
 ***
 
+### V17 <sub>(1.20, 1.19.2)</sub>
+> Fixed disabled wallents for servers<br>
+> Fixed coin pickup when wallets are disabled<br>
+> Removed moving wallet GUI feature<br>
+> Fixed wallet GUI snapping (AT LAST!)<br>
+> Added config options walletGuiPos and walletGuiAxis (default is middle left)
+
+### V16 <sub>(1.20)</sub>
+> Ported to 1.20
+
 ### V15.3 <sub>(1.19.2)</sub>
 > Fixed auto pickup not working on servers<br>
 > Fixed auto pickup config not being interpreted correctly on servers
