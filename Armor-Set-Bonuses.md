@@ -13,7 +13,8 @@
 
 <strong>Discord:</strong> [Click here](https://discord.gg/R4yaRqr2gN).
 
-[Mod Video Guide](https://youtu.be/S9aMKXQ2TLo?si=AVsya19lOMSF5utp)
+[Mod Overview](https://youtu.be/fuZF8ubUlEc)
+[Mod Configuration Guide](https://youtu.be/S9aMKXQ2TLo?si=AVsya19lOMSF5utp)
 ***
 
 # Change Log
