@@ -25,7 +25,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 ***
 
 # Feature List
-> - Copper, Silver, Gold and Platinum coins that can be dropped from any living thing.
+> - Copper, Iron, Gold and Platinum coins that can be dropped from any living thing.
 > - A bag and purse to store the coins in.
 > - Modded mobs support (the mod entities must extend LivingEntity).
 > - Extended mod support through configuration.
@@ -58,7 +58,7 @@ Position of GUI is remembered in config (across worlds).
 ## Drop Rates
 Coin drop rates are easily configurable and can be changed in the config file. Here are the default values:
 > Copper coin - 65%<br>
-> Silver coin - 24%<br>
+> Iron coin - 24%<br>
 > Gold coin - 8%<br>
 > Platinum coin - 1%
 
@@ -71,8 +71,8 @@ However, the amount of health the entity has will affect the amount of coins dro
 
 ## Conversion Rates
 By default, this is the conversion rate for each coin. This can be changed in the config file.
-> 10 copper coins are equal to 1 silver coin.<br>
-> 10 silver coins are equal to 1 gold coin.<br>
+> 10 copper coins are equal to 1 iron coin.<br>
+> 10 iron coins are equal to 1 gold coin.<br>
 > 10 gold coins are equal to 1 platinum coin.
 
 <strong>To convert the coins to the next level:</strong> Hold the stack in your hand and right click it (must be in survival).
@@ -101,8 +101,8 @@ These can be affected by the entity health. By default this is <strong>disabled<
 The mob health is checked with whatever config options you set.
 Depending on the <i>healthBoost</i> value, it will decide on the weights for the coin drop rates:
 * Copper - no change
-* Silver - Copper rate is decreased, silver is increased
-* Gold - Copper and silver rate is decreased, gold is increased
+* Iron - Copper rate is decreased, iron is increased
+* Gold - Copper and iron rate is decreased, gold is increased
 * Platinum - All rates are decreased, apart from platinum which is increased.
 
 Here is the math:
