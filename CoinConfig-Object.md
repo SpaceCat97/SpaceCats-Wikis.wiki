@@ -49,6 +49,90 @@
         <td>Should platinum coins be disabled?</td>
         <td>false</td>
     </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
+    <tr>
+    	<td>disableCoin</td>
+        <td>Boolean</td>
+        <td>Should  coins be disabled?</td>
+        <td>true</td>
+    </tr>
 </table>
 
 ***
