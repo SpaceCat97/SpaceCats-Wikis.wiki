@@ -18,6 +18,41 @@
 
 ***
 
+### V18 <sub>(1.20, 1.19.2)</sub>
+> Rebuilt wallet GUI build process to support modularity<br>
+> Optimizations across the board<br>
+> Added move buttons to wallet GUI<br>
+> Added key binding for wallet GUI visibility<br>
+> Added clientShowWallet config option, controlled by wallet visibility key binding<br>
+> Added walletDisplay config option, you can choose what the wallet should show. Options: "coins", "tokens", "autopickup" "movebuttons"<br>
+> Added advanced coin conversion features, you can now choose the order conversion for coins. Default is copper > iron > gold > platinum<br>
+> Tokens can now be stored in the wallet (config option).<br>
+> Changed text display for the wallet.<br>
+> Added full translation file support.<br><br>
+> Added coins:<br>
+> - tin<br>
+> - nickel<br>
+> - silver<br>
+> - steel<br>
+> - bronze<br>
+> - brass<br>
+> - osmium<br>
+> - diamond<br>
+> - emerald<br>
+> - ruby<br>
+> - sapphire<br>
+> - topaz<br>
+> <br>
+> Added config options for all the newly added coins.<br>
+> Added config option "coinConversionOrder". This allows you to define what order the coins should convert in. Possible values: copper, iron, gold, platinum, tin, nickel, silver, steel, bronze, brass, osmium, diamond, emerald, ruby, sapphire, topaz<br>
+> Added config option "dropboostHealth". This array should have the same number of entries as "coinConversionOrder", if it does not, the healthDropRates feature will be disabled. Each number represents a boundary for the health. If the entitys health is in the bounds then the coin that then number correlates to will be more likely to drop.<br>
+> Removed config options copperDropboostHealth, ironDropboostHealth, goldDropboostHealth, platinumDropboostHealth
+> <br>
+> These have been replaced by a new config item called "dropboostHealth" which works the same way, except supports all coins depending what you have configured.<br>
+> Renamed the original "Silver" coin to "Iron". You will not lose your coins.<br>
+> Reworked loot system to work with any of the new coins, according to "coinConversionOrder" config.<br>
+> Fixed mixin minversion log error.<br>
+
 ### V17 <sub>(1.20, 1.19.2)</sub>
 > Fixed disabled wallents for servers<br>
 > Fixed coin pickup when wallets are disabled<br>
