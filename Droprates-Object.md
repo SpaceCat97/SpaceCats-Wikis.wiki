@@ -44,28 +44,82 @@
         <td>1</td>
     </tr>
     <tr>
-    	<td>copperDropboostHealth</td>
+    	<td>tin</td>
         <td>Whole Number</td>
-        <td>If the health is between 0 and this number (and healthDroprates are enabled), drop rates will not change</td>
-        <td>20</td>
+        <td>Droprate for tin coins</td>
+        <td>0</td>
     </tr>
     <tr>
-    	<td>ironDropboostHealth</td>
+    	<td>nickel</td>
         <td>Whole Number</td>
-        <td>If the health is between copperCoinHealthBoost and this number (and healthDroprates are enabled), an iron coin is more likely to drop</td>
-        <td>20</td>
+        <td>Droprate for nickel coins</td>
+        <td>0</td>
     </tr>
     <tr>
-    	<td>goldDropboostHealth</td>
+    	<td>silver</td>
         <td>Whole Number</td>
-        <td>If the health is between ironCoinHealthBoost and this number (and healthDroprates are enabled), a gold coin is more likely to drop</td>
-        <td>60</td>
+        <td>Droprate for silver coins</td>
+        <td>0</td>
     </tr>
     <tr>
-    	<td>platinumDropboostHealth</td>
+    	<td>steel</td>
         <td>Whole Number</td>
-        <td>If the health is greater than this number (and healthDroprates are enabled), a platinum coin is more likely to drop</td>
-        <td>80</td>
+        <td>Droprate for steel coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>bronze</td>
+        <td>Whole Number</td>
+        <td>Droprate for bronze coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>brass</td>
+        <td>Whole Number</td>
+        <td>Droprate for brass coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>osmium</td>
+        <td>Whole Number</td>
+        <td>Droprate for osmium coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>diamond</td>
+        <td>Whole Number</td>
+        <td>Droprate for diamond coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>emerald</td>
+        <td>Whole Number</td>
+        <td>Droprate for emerald coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>ruby</td>
+        <td>Whole Number</td>
+        <td>Droprate for ruby coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>sapphire</td>
+        <td>Whole Number</td>
+        <td>Droprate for sapphire coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>topaz</td>
+        <td>Whole Number</td>
+        <td>Droprate for topaz coins</td>
+        <td>0</td>
+    </tr>
+    <tr>
+    	<td>dropboostHealth</td>
+        <td>Whole Number Array</td>
+        <td>If healthDroprates are enabled, drop rates will change according to the calculation outlined on the wiki home page. This correlates to the "coinConversionOrder" configuration option</td>
+        <td>[20,40,60,80]</td>
     </tr>
     <tr>
     	<td>lootingBonusMax</td>
