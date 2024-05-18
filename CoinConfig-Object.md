@@ -50,88 +50,82 @@
         <td>false</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableTinCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should tin coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableNickelCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should nickel coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableSilverCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should silver coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableSteelCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should steel coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableBronzeCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should bronze coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableBrassCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should brass coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableOsmiumCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should osmium coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableDiamondCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should diamond coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableEmeraldCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should emerald coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableRubyCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should ruby coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableSapphireCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should sapphire coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
+    	<td>disableTopazCoin</td>
         <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
+        <td>Should topaz coins be disabled?</td>
         <td>true</td>
     </tr>
     <tr>
-    	<td>disableCoin</td>
-        <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
-        <td>true</td>
-    </tr>
-    <tr>
-    	<td>disableCoin</td>
-        <td>Boolean</td>
-        <td>Should  coins be disabled?</td>
-        <td>true</td>
+    	<td>coinConversionOrder</td>
+        <td>String Array</td>
+        <td>What order the coins should convert in? Possible values: copper, iron, gold, platinum, tin, nickel, silver, steel, bronze, brass, osmium, diamond, emerald, ruby, sapphire, topaz</td>
+        <td>["copper","iron","gold","platinum"]</td>
     </tr>
 </table>
 
