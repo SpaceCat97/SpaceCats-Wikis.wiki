@@ -31,6 +31,12 @@
         <td>The maximum size for the wallet (the gui that appears alongisde other GUIs). Strongly recommended that you keep this below 1000</td>
         <td>999</td>
     </tr>
+    <tr>
+    	<td>walletDisplay</td>
+        <td>String Array</td>
+        <td>What should the wallet show? Options: "coins", "tokens", "autopickup" "movebuttons"</td>
+        <td>["coins","autopickup","movebuttons"]</td>
+    </tr>
 </table>
 
 ***
