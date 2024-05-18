@@ -16,7 +16,7 @@ Click [here](https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Change-Log-(Dot-
 
 ***
 # Notes
-- You can disable specific coins. If a coin is disabled, it will be skipped when converting a coin up/down. For example, if gold is disabled, converting iron coins will go straight to platinum and vice-versa.
+- You can disable specific coins. If a coin is disabled, cannot be converted or dropped in the loot tables (unless manually overriden).
 - WARNING: Disabling coins will remove it from the loot table, changing the loot weights. Be sure to test and modify them accordingly.
 - <strong>Server admin note:</strong> I have implemented a custom packet that will tell the client what the conversion rate is when they join the server. This should stop any cheaters from overcoming the limit and putting their own configured rate in. If you find someone exploiting this please let me know and provide as much info as possible.
 
@@ -25,12 +25,10 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 ***
 
 # Feature List
-> - Copper, Iron, Gold and Platinum coins that can be dropped from any living thing.
-> - A bag and purse to store the coins in.
+> - A large variety of configurable coins that can be dropped from any living thing.
 > - Modded mobs support (the mod entities must extend LivingEntity).
 > - Extended mod support through configuration.
 > - A wide range of configuration options for you to fine-tune this mod to best suit the theme and gameplay.
-> - Curios slot support. Auto pickup no longer uses curios, no keybinds any more either.
 > - Chest loot support (with configurable amounts).
 > - Coin conversion can be disabled.
 > - A special coin inventory! This 'wallet' should be accessible from any inventory. It can be moved on screen too.
@@ -66,6 +64,9 @@ The rarity does not change according to the entity it is dropped from. This mean
 
 However, the amount of health the entity has will affect the amount of coins dropped. By default the amount of coins dropped is the entity health / 20 (plus any looting enchantments).
 <strong>Example:</strong> If a mob has 40 health, it will drop 2 coins (40 / 20 = 2).
+This is also configurable using the "dropboostHealth" value, which directly correlates to the "coinConversionOrder" value.
+
+If you enable any other coins, you'll have to configure their drop rate.
 
 ***
 
