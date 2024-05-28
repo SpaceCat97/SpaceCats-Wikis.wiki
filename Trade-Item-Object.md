@@ -96,7 +96,7 @@
     	<td>effects</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Effect-Object">Effect Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>These effects will be applied to the object. Primarily used for potions</td>
+        <td>These effects will be applied to the object. Primarily used for potions and tipped arrows</td>
         <td></td>
     </tr>
     <tr>
