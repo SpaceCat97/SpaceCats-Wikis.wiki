@@ -36,20 +36,6 @@
         <td>If false, the effect will be invisible to the player (not recommended)</td>
         <td>true</td>
     </tr>
-    <tr>
-    	<td>potionKey</td>
-        <td>String</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>Only required if the item is "minecraft:tipped_arrow"</td>
-        <td>minecraft:empty</td>
-    </tr>
-    <tr>
-    	<td>blacklistedPotionKeys</td>
-        <td>String Array</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Any entries here will stop the effect being selected when randomly generated</td>
-        <td></td>
-    </tr>
 </table>
 
 ***
