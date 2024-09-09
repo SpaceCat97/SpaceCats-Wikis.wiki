@@ -69,7 +69,7 @@ Need further help? Check out the examples provided, then reach out to me on [dis
     </tr>
     <tr>
     	<td>jobs</td>
-        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Chat-Object">Job Object</a></td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Object">Job Object</a></td>
         <td>An object containing settings directly related to jobs</td>
         <td></td>
     </tr>
