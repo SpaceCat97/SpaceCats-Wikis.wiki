@@ -8,34 +8,58 @@
         <th>Default Value</th>
     </tr>
     <tr>
-    	<td>walletEnabled</td>
-        <td>Boolean</td>
-        <td>Do you want to enable the wallet gui in the inventory screens?</td>
-        <td>true</td>
+    	<td>miner</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Miner-Object">Miner Object</a></td>
+        <td>All settings for the miner occupation</td>
+        <td></td>
     </tr>
     <tr>
-    	<td>walletGuiPos</td>
-        <td>String</td>
-        <td>Where should wallet GUI appear?<br><strong>Possible values:</strong> top, middle, bottom</td>
-        <td>middle</td>
+    	<td>farmer</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Farmer-Object">Farmer Object</a></td>
+        <td>All settings for the farmer occupation</td>
+        <td></td>
     </tr>
     <tr>
-    	<td>walletGuiAxis</td>
-        <td>String</td>
-        <td>On what side of the inventory should the wallet GUI appear?<br><strong>Possible values:</strong> left, right, top, bottom</td>
-        <td>left</td>
+    	<td>butcher</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Butcher-Object">Butcher Object</a></td>
+        <td>All settings for the butcher occupation</td>
+        <td></td>
     </tr>
     <tr>
-    	<td>walletMaxSlotSize</td>
-        <td>Whole Number</td>
-        <td>The maximum size for the wallet (the gui that appears alongisde other GUIs). Strongly recommended that you keep this below 1000</td>
-        <td>999</td>
+    	<td>digger</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Digger-Object">Digger Object</a></td>
+        <td>All settings for the digger occupation</td>
+        <td></td>
     </tr>
     <tr>
-    	<td>walletDisplay</td>
-        <td>String Array</td>
-        <td>What should the wallet show? Options: "coins", "tokens", "autopickup" "movebuttons"</td>
-        <td>["coins","autopickup","movebuttons"]</td>
+    	<td>fighter</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Fighter-Object">Fighter Object</a></td>
+        <td>All settings for the fighter occupation</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>lumberjack</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Lumberjack-Object">Lumberjack Object</a></td>
+        <td>All settings for the lumberjack occupation</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>smith</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Smith-Object">Smith Object</a></td>
+        <td>All settings for the smith occupation</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>pokemontrainer</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Job-Pokemon-Trainer-Object">Pokemon Trainer Object</a></td>
+        <td>All settings for the pokemon trainer occupation (cobblemon integration)</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td>pokemonhunter</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Pokemon-Hunter-Object">Pokemon Hunter Object</a></td>
+        <td>All settings for the pokemon hunter occupation (cobblemon integration)</td>
+        <td></td>
     </tr>
 </table>
 
