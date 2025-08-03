@@ -18,6 +18,22 @@
 
 ***
 
+### 14.0 <sub>(1.16.5, 1.18.2, 1.19.2, 1.20+)</sub>
+> Fixed inBiome condition wording<br>
+> Fixed inBiome condition not inverting<br>
+> Fixed onBlock condition not applying when the player is on a block that is not full size<br>
+> Fixed hideBonusDescription not applying to partial set bonuses<br>
+> Fixed issue when there is only one enchantment and shouldHave = false<br>
+> Added new condition onFire - is the entity on fire?<br>
+> Added new condition isRiding - is the entity riding another entity?<br>
+> Added new condition yLevelRange - is the entity between y1,y2? ("extra": "y1,y2")<br>
+> Added new condition healthRange - is the entity's health between x,y? ("extra": "x,y")<br>
+> Added new condition armorRange - is the entity's armor between x,y? ("extra": "x,y")<br>
+> Updated inBiome condition to support tags (eg: #forge:is_forest, #c:forest)<br>
+> Added "percentageChance" feature, when applying any bonus you can set it to apply with chance. This number should be between 0 (exclusive) and 100 (exclusive)<br>
+> Added "tagData" field to SetPiece objects. You can now define a tag that the equipped item must have in order for the effect to apply. This can be in "or" or "and" mode. The tag must be an escaped JSON
+
+
 ### 13.0 <sub>(1.16.5, 1.18.2, 1.19.2, 1.20+)</sub>
 > Added "inverted" option to conditions. If set to true, the bonus will apply when the condition is NOT met<br>
 > Added "indimension" condition. Works the same as "inbiome" except it is for dimensions<br>
