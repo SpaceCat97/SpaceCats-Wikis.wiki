@@ -91,6 +91,13 @@
         <td>In-game conditions that must be met to trigger the bonus</td>
         <td></td>
     </tr>
+    <tr>
+    	<td>percentageChance</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>When applying any bonus you can set it to apply with chance. This number should be between 0 (exclusive) and 100 (exclusive)</td>
+        <td>100</td>
+    </tr>
 </table>
 
 ***
