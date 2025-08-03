@@ -1,5 +1,7 @@
 # JSON Specification
 
+Here's an example JSON file: https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/ASB/Example%20TagData
+
 <table>
 	<tr>
     	<th>Field Name</th>
