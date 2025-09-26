@@ -44,6 +44,50 @@ Tip: If /cle is hard to remember, you can also use /event
     	<td>/cle settings</td>
         <td>Displays a list of current settings</td>
     </tr>
+    <tr>
+    	<td>/cle set <property></td>
+        <td>Change mod settings, please consult the in game command for guidance</td>
+    </tr>
+    <tr>
+    	<td>/cle blacklistedItems</td>
+        <td>View/modify what items should not be dropped by the event system, please consult the in game command for guidance</td>
+    </tr>
+    <tr>
+    	<td>/cle prepare</td>
+        <td>Prepare for an event, triggers an announcement</td>
+    </tr>
+    <tr>
+    	<td>/cle start</td>
+        <td>Starts an event (has validation for settings)</td>
+    </tr>
+    <tr>
+    	<td>/cle cancel</td>
+        <td>Cancels a prepared/ongoing event</td>
+    </tr>
+    <tr>
+    	<td>/cle join</td>
+        <td>Join the event</td>
+    </tr>
+    <tr>
+    	<td>/cle leave</td>
+        <td>Leave the event</td>
+    </tr>
+    <tr>
+    	<td>/cle players</td>
+        <td>List all the players who have signed up to the event</td>
+    </tr>
+    <tr>
+    	<td>/cle claim</td>
+        <td>Claim your event rewards</td>
+    </tr>
+    <tr>
+    	<td>/cle listUnclaimedRewards</td>
+        <td>List all the unclaimed rewards you've earned from an event</td>
+    </tr>
+    <tr>
+    	<td>/cle allUnclaimedRewards</td>
+        <td>List all players' unclaimed rewards</td>
+    </tr>
 </table>
 
 ***
