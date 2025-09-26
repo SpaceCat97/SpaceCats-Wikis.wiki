@@ -32,7 +32,11 @@ Need further help? Check out the examples provided, then reach out to me on [dis
 Tip: If /cle is hard to remember, you can also use /event
 
 <table>
-	<tr>
+    <tr>
+    	<th>Command</th>
+        <th>Description</th>
+    </tr>
+    <tr>
     	<th>/cle info</th>
         <th>Shows mod information</th>
     </tr>
