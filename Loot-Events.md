@@ -37,12 +37,12 @@ Tip: If /cle is hard to remember, you can also use /event
         <th>Description</th>
     </tr>
     <tr>
-    	<th>/cle info</th>
-        <th>Shows mod information</th>
+    	<td>/cle info</td>
+        <td>Shows mod information</td>
     </tr>
     <tr>
-    	<td>armorSetName</td>
-        <td>String</td>
+    	<td>/cle settings</td>
+        <td>Displays a list of current settings</td>
     </tr>
 </table>
 
