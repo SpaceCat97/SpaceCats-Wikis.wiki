@@ -12,7 +12,7 @@
     	<td>type</td>
         <td>String</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"<br>"inBiome" - This is not available in 1.16.5<br>"timeRange"<br>"moonPhase"<br>"inDimension"<br>"onFire"<br>"isRiding"<br>"yLevelRange"<br>"healthRange"<br>"hotkeyActive" - Coming Soon</td>
+        <td>Possible Values:<br>"inLava"<br>"inRain"<br>"inWater"<br>"onBlock"<br>"isUsingMainHand"<br>"isUsingOffHand"<br>"inBiome" - This is not available in 1.16.5<br>"timeRange"<br>"moonPhase"<br>"inDimension"<br>"onFire"<br>"isRiding"<br>"yLevelRange"<br>"healthRange"<br>"hotkeyActive"</td>
         <td></td>
     </tr>
     <tr>
