@@ -19,7 +19,7 @@
     	<td>enchantmentLevel</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
-        <td>The level of the enchantment to apply to the item. <b>This can be random by setting the value to -1</b></td>
+        <td>The level of the enchantment to apply to the item. <b>This can be random by setting the value to -1. Below 1.21 only</b></td>
         <td></td>
     </tr>
     <tr>
