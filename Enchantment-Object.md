@@ -23,6 +23,13 @@
         <td></td>
     </tr>
     <tr>
+    	<td>minEnchantmentLevel</td>
+        <td>Whole Number</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/required.png" width="80"></td>
+        <td>The minimum level of the enchantment to apply to the item. <b>1.21.1 Only</b></td>
+        <td></td>
+    </tr>
+    <tr>
     	<td>maxEnchantmentLevel</td>
         <td>Whole Number</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
