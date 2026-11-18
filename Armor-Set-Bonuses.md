@@ -161,6 +161,13 @@ Need further help? Check out the examples provided, then reach out to me on [dis
         <td>Adds custom lines to the tooltips of items that are a part of this set (normally used alongside "hideGeneratedTooltip"). This can be a translation key if you'd like to use your own lang file.</td>
         <td></td>
     </tr>
+    <tr>
+    	<td>hideCustomTooltipBehindKeybind</td>
+        <td>Boolean</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>Makes "customTooltips" require the keybind press in order to appear.</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
