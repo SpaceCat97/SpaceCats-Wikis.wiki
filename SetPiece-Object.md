@@ -43,6 +43,13 @@
         <td>An object containing the tags that should the armor should have to be a part of the armor set</td>
         <td></td>
     </tr>
+    <tr>
+        <td>description</td>
+        <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/TagData-Object">TagData Object</a></td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
+        <td>If defined, this will replace the default-generated tooltip for a set piece</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
