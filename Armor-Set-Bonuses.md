@@ -165,8 +165,8 @@ Need further help? Check out the examples provided, then reach out to me on [dis
     	<td>hideCustomTooltipBehindKeybind</td>
         <td>Boolean</td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
-        <td>Makes "customTooltips" require the keybind press in order to appear.</td>
-        <td></td>
+        <td>Makes "customTooltips" require the keybind press in order to appear. (1.21.1 onwards)</td>
+        <td>false</td>
     </tr>
 </table>
 
