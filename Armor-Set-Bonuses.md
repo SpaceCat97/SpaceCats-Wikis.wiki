@@ -127,13 +127,6 @@ Need further help? Check out the examples provided, then reach out to me on [dis
         <td></td>
     </tr>
     <tr>
-    	<td>partialBonusRequiredAmount</td>
-        <td>Integer</td>
-        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
-        <td>How many pieces of a set need to be required to trigger the partial bonuses? Must be less than the amount of pieces the set has. Condition: is "partialSetBonuses" defined?</td>
-        <td></td>
-    </tr>
-    <tr>
     	<td>partialSetBonuses</td>
         <td><a href="https://github.com/SpaceCat97/SpaceCats-Wikis/wiki/Bonus-Object">Bonus Object Array</a></td>
         <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/optional.png" width="80"></td>
