@@ -98,6 +98,13 @@
         <td>When applying any bonus you can set it to apply with chance. This number should be between 0 (exclusive) and 100 (exclusive)</td>
         <td>100</td>
     </tr>
+    <tr>
+    	<td>partialBonusRequiredAmount</td>
+        <td>Integer</td>
+        <td><img src="https://github.com/SpaceCat97/SpaceCats-Wikis/blob/main/textures/conditional.png" width="80"></td>
+        <td>How many pieces of a set need to be required to trigger this partial bonus? Must be less than the amount of pieces the set has. Condition: is this entry a child of "partialSetBonuses"?</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
